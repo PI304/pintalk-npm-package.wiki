@@ -1,3 +1,16 @@
+## branch strategy
+Lightweight Branching Model
+
+Feature Branch
+
+새로운 기능을 추가하는 경우, Feature/[기능이름] 의 형태로 main 브랜치에서 분기합니다.
+
+기능의 단위가 크거나 같은 기능을 여러 단위로 쪼개는 경우 기능 이름 뒤에 순차적으로 넘버를 붙이도록 합니다.
+
+Fix Branch
+
+기존 기능을 수정할 경우, Fix/[수정한 기능이름] 의 형태로 main 브랜치에서 분기합니다.
+
 ## Commit Convention
 
 feat: 기능 추가인 경우
